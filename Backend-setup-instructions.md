@@ -18,16 +18,16 @@ This guide will help you set up and run the backend for the Buzzaar project.
 2. Navigate to the backend directory:
 
    ```bash
-   cd buzzaar-backend
+   cd buzzaar-backend/buzzaar_core
    ```
 
-3. Create a virtual environment inside the folder:
+3. Create a virtual environment and install all dependencies using Poetry:
 
    ```bash
    poetry install
    ```
 
-4. Activate the virtual environment (specific to your shell):
+4. Activate the virtual environment:
    - **Bash**:
      ```bash
      poetry shell
