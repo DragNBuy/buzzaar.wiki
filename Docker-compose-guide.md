@@ -139,3 +139,28 @@ cd buzzaar-frontent/buzzaar_client
 ```
 npm install
 ```
+4. Navigate to the folder where the root of Buzzaar repo is located.
+```
+cd ../..
+```
+5. Create a .env file in the root directory of Buzzaar repo using your text editor of choice.
+```
+DEBUG=True
+SECRET_KEY=A Django secret key, that needs to be generated using from django.core.management.utils import get_random_secret_key
+
+POSTGRES_DB=buzzaar_db
+POSTGRES_USER=buzzaar_user
+POSTGRES_PASSWORD=secure password
+POSTGRES_HOST_AUTH_METHOD=md5
+DATABASE_PORT=5432
+```
+`POSTGRES_USER` and `POSTGRES_PASSWORD` may be adjusted to your taste.
+
+6. Generate the secret key for Django and update your .env file to use it. [Follow the steps from 2 to 7 in these instructions](https://github.com/DragNBuy/buzzaar/wiki/Backend-setup-instructions), but skip the .env file creation, as we already have one in our project root.
+
+# Running the Docker images
+You are now ready to run the Docker project. To do so, you need to run the following command:
+```
+docker compose down && docker compose up --build
+```
+This command takes down any images currently running on Docker, builds them again if they are not cached, and starts them. After running this command, Buzzaar should be up and running.
