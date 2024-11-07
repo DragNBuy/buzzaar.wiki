@@ -126,4 +126,4 @@ This guide will help you set up and run the backend for the Buzzaar project.
 
 ## Extra tips
 
-- Use automatic virtual environment managing software like [https://direnv.net](direnv).
+- Use automatic virtual environment managing software like [direnv](https://direnv.net).
