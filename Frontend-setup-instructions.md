@@ -102,4 +102,4 @@ export const environment = {
 ## Tips  
 
 - Use [nvm](https://github.com/nvm-sh/nvm) to manage Node.js versions.  
-- Install [Prettier](https://prettier.io/) for consistent code formatting.  
+- Install [Prettierd](https://github.com/fsouza/prettierd) for consistent code formatting.  
