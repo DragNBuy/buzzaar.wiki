@@ -1,7 +1,7 @@
 The purpose of this guide is to walk the developer through the installation process of Docker, a containerization tool used in deployment of Buzzaar.
 
 # Prerequisites
-- [Node.js v18+](https://nodejs.org/en)
+- [Node.js v18](https://nodejs.org/en)
 - [PostgreSQL](https://www.postgresql.org/download/)
 # Docker installation
 ## Windows
