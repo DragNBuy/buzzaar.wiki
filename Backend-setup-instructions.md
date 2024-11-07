@@ -3,9 +3,9 @@
 This guide will help you set up and run the backend for the Buzzaar project.
 
 ## Prerequisites
-- Python 3.12.x installed on your system
+- [Python 3](https://www.python.org) installed on your system
 - pip, pip-dev, pip-venv installed
-- poetry installed on your system (using a tool like pipx is highly recommended)
+- [Poetry](https://python-poetry.org) installed on your system (using a tool like pipx is highly recommended)
 
 ## Installation Steps
 
