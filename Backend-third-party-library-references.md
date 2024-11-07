@@ -1,6 +1,6 @@
 # Backend Third-Party Modules
 
-This document provides an overview of the most important third-party modules used in the backend of the Buzzaar project. Each library is essential for building, securing, and maintaining the functionality of the platform.
+This document provides an overview of the most important third-party modules used in the backend of the Buzzaar project.
 
 ## General Dependencies
 
