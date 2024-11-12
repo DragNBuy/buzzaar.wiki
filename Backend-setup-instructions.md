@@ -80,6 +80,7 @@ This guide will help you set up and run the backend for the Buzzaar project.
    ```
    DEBUG=True
    SECRET_KEY=A Django secret key, that needs to be generated using from django.core.management.utils import get_random_secret_key
+   ALLOWED_HOSTS=localhost,127.0.0.l
 
    POSTGRES_DB=buzzaar_db
    POSTGRES_USER=buzzaar_user
