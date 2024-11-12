@@ -128,3 +128,28 @@ This guide will help you set up and run the backend for the Buzzaar project.
 ## Extra tips
 
 - Use automatic virtual environment managing software like [direnv](https://direnv.net).
+- Use pyright with django-stubs, here's an example pyrightconfig.json
+
+```json
+{
+  "exclude": [ ".direnv", "__pycache__", "node_modules" ],
+  "venvPath": "$HOME/.cache/pypoetry/virtualenvs",
+  "venv": "buzzaar-core-cyE_URTw-py3.12",
+
+  "reportTypeshedErrors": false,
+  "reportMissingImports": true,
+  "reportMissingTypeStubs": false,
+  "reportIncompatibleVariableOverride": false,
+
+  "executionEnvironments": [
+    {
+      "root": "./",
+      "venv": '$HOME/.cache/pypoetry/virtualenvs/buzzaar-core-cyE_URTw-py3.12",
+      "extraPaths": [
+        "./buzzaar_core",
+        "$HOME/.cache/pypoetry/virtualenvs/buzzaar-core-cyE_URTw-py3.12/lib/python3.12/site-packages"
+      ]
+    }
+  ]
+}
+```
