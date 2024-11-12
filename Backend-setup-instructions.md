@@ -128,6 +128,7 @@ This guide will help you set up and run the backend for the Buzzaar project.
 ## Extra tips
 
 - Use automatic virtual environment managing software like [direnv](https://direnv.net).
+- Use [black](https://github.com/psf/black) and [isort](https://github.com/pycqa/isort/) for formatting.
 - Use pyright with django-stubs, here's an example pyrightconfig.json
 
 ```json
