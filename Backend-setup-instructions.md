@@ -144,7 +144,7 @@ This guide will help you set up and run the backend for the Buzzaar project.
   "executionEnvironments": [
     {
       "root": "./",
-      "venv": '$HOME/.cache/pypoetry/virtualenvs/buzzaar-core-cyE_URTw-py3.12",
+      "venv": "$HOME/.cache/pypoetry/virtualenvs/buzzaar-core-cyE_URTw-py3.12",
       "extraPaths": [
         "./buzzaar_core",
         "$HOME/.cache/pypoetry/virtualenvs/buzzaar-core-cyE_URTw-py3.12/lib/python3.12/site-packages"
